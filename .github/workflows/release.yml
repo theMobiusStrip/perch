@@ -86,7 +86,7 @@ jobs:
 
             1. Download the `.dmg` below
             2. Open it and drag **Perch** to **Applications**
-            3. First launch only — Perch is open-source and ad-hoc signed, not Apple-notarized, so macOS asks once:
+            3. First launch only — Perch uses an ad hoc signature and lacks Apple notarization, so macOS asks once:
                - **macOS 14 (Sonoma):** right-click Perch.app → **Open** → click **Open**
                - **macOS 15+ (Sequoia):** double-click Perch.app, close the warning, then open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**
             4. Launch Perch, then open **Monitoring Setup…** from the menu bar.

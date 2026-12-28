@@ -4,6 +4,11 @@ Notable changes to Perch are documented here. Dates use `YYYY-MM-DD`.
 
 ## [Unreleased]
 
+### Changed
+
+- Changed the project license from MIT to [MITNC-1.0](LICENSE). Earlier
+  MIT releases retain their original terms.
+
 ## [1.8.0] - 2026-09-15
 
 ### Added

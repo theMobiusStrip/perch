@@ -19,6 +19,7 @@ app: build
 	mkdir -p $(APP)/Contents/MacOS $(APP)/Contents/Resources
 	cp $(BIN)/Perch $(APP)/Contents/MacOS/Perch
 	cp $(BIN)/perch-bridge $(APP)/Contents/Resources/perch-bridge
+	cp LICENSE $(APP)/Contents/Resources/LICENSE
 	cp Support/Info.plist $(APP)/Contents/Info.plist
 	if [ -n "$(GIT_VERSION)" ]; then \
 		plutil -replace CFBundleShortVersionString -string "$(GIT_VERSION)" $(APP)/Contents/Info.plist; \
