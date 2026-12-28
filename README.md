@@ -14,7 +14,7 @@ turns dangerous. Never gets in the way.
 [![CI](https://github.com/theMobiusStrip/perch/actions/workflows/ci.yml/badge.svg)](https://github.com/theMobiusStrip/perch/actions/workflows/ci.yml)
 [![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)](https://swift.org)
 [![macOS 14+](https://img.shields.io/badge/macOS-14%2B-000000?logo=apple)](https://www.apple.com/macos/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 [![Local only](https://img.shields.io/badge/telemetry-zero-brightgreen)](#security-model)
 
 [Releases](https://github.com/theMobiusStrip/perch/releases) ·
@@ -198,8 +198,8 @@ scan. Implementation: [`SkillScanner.swift`](Sources/Perch/Model/SkillScanner.sw
 [**Releases**](https://github.com/theMobiusStrip/perch/releases), open it,
 and drag **Perch** into **Applications**.
 
-**2.** First launch — approve the app once. Perch is open-source and signed
-locally rather than notarized by Apple, so macOS asks you to confirm:
+**2.** First launch — approve the app once. Perch uses an ad hoc signature
+and lacks Apple notarization, so macOS asks you to confirm:
 
 <table>
 <tr><th>macOS 15+ (Sequoia)</th><th>macOS 14 (Sonoma)</th></tr>
@@ -428,4 +428,6 @@ setup.
 
 ## License
 
-[MIT](LICENSE)
+This version uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Section 2 excludes Anthropic and the other parties it defines. Earlier
+versions released under MIT retain their original terms.

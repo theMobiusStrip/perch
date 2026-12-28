@@ -405,8 +405,8 @@ final class StatusItemController: NSObject, NSMenuDelegate {
         // Honest about the one network call: it exists only when the update
         // check is enabled.
         let networkLine = updateChecker.autoCheckEnabled
-            ? "100% local · one network call: GitHub update check · MIT license"
-            : "100% local · zero network calls · MIT license"
+            ? "100% local · one network call: GitHub update check · MITNC-1.0"
+            : "100% local · zero network calls · MITNC-1.0"
         showText("""
         Perch \(AppVersion.string)
         Read-only security watchtower for Claude Code and Codex.
